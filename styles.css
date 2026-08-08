@@ -4,8 +4,23 @@ body {
   margin: 40px auto;
 }
 
+h1 {
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.buttons {
+  text-align: center;
+  margin-top: 150px;
+}
+
 button {
   margin-top: 10px;
+  border-radius: 5px;
+  padding: 5px 10px;
+  background-color: rgb(82, 90, 171);
+  color: white;
+  text-transform: uppercase;
 }
 
 .result {
@@ -19,4 +34,10 @@ img {
 #downloadLink {
   display: none;
   margin-top: 10px;
+}
+
+.btn::file-selector-button {
+  border-radius: 5px;
+  padding: 5px 10px;
+  background-color: antiquewhite;
 }
